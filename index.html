@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuantumSyn Therapeutics</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="qs-header">
+      <div class="container">
+        <h1 class="logo">Quantum<span>Syn</span></h1>
+        <nav>
+          <ul>
+            <li><a href="#metodologia">Metodología</a></li>
+            <li><a href="#programas">Programas</a></li>
+            <li><a href="#privado">Acceso Privado</a></li>
+          </ul>
+        </nav>
+        <a class="btn-primary" href="#contacto">Conversemos</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        src="https://images.unsplash.com/photo-1628348325997-d86b539b3d0a?auto=format&amp;fit=crop&amp;w=1440&amp;q=80"
+        alt="Molecular lattice"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2>Pioneros en Biotecnología Cuántica</h2>
+        <p>
+          Fusionamos mecánica cuántica y biología sintética para acelerar la
+          medicina de próxima generación.
+        </p>
+        <a class="btn-secondary" href="#metodologia">Explorar nuestra ciencia</a>
+      </div>
+    </section>
+
+    <!-- Interactive Molecular Viz -->
+    <section class="viz" aria-labelledby="viz-title">
+      <h2 id="viz-title">Visualización Molecular Interactiva</h2>
+      <p class="section-intro">
+        Interactúa con las estructuras de proteínas diseñadas mediante
+        algoritmos cuánticos propietarios.
+      </p>
+      <div id="molecule-canvas" class="viz-canvas" role="img" aria-label="Modelo 3D de proteína"></div>
+    </section>
+
+    <!-- Pipeline Visualization -->
+    <section class="pipeline" aria-labelledby="pipeline-title">
+      <h2 id="pipeline-title">Pipeline de Investigación</h2>
+      <p class="section-intro">
+        Desde la hipótesis hasta los ensayos clínicos, visualiza el progreso en
+        tiempo real.
+      </p>
+      <svg id="pipeline-chart" class="pipeline-chart"></svg>
+    </section>
+
+    <!-- Nuestra Metodología -->
+    <section id="metodologia" class="text-section">
+      <h2>Nuestra Metodología</h2>
+      <p>
+        Nuestro enfoque combina simulaciones cuánticas, IA generativa y
+        automatización robótica para acelerar la identificación de fármacos.
+        Cada molécula es validada rigurosamente mediante protocolos de
+        verificación cruzada en seco y en húmedo, garantizando precisión
+        científica sin precedentes.
+      </p>
+      <ul class="checklist">
+        <li>Simulaciones cuánticas de alta fidelidad</li>
+        <li>Análisis multiómico impulsado por IA</li>
+        <li>Automatización robótica de laboratorio 24/7</li>
+        <li>Validación biofísica y modelos in vivo</li>
+      </ul>
+    </section>
+
+    <!-- Programas de Coaching -->
+    <section id="programas" class="programas">
+      <h2>Programas de Coaching Científico</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>BioStart</h3>
+          <p>
+            Mentoría para investigadores emergentes que buscan lanzar
+            descubrimientos al mercado.
+          </p>
+          <span class="tag">8 semanas</span>
+        </article>
+        <article class="card">
+          <h3>QuantumLab Mastery</h3>
+          <p>
+            Capacitación avanzada en simulaciones cuánticas y optimización de
+            flujos de trabajo bioinformáticos.
+          </p>
+          <span class="tag">12 semanas</span>
+        </article>
+        <article class="card">
+          <h3>Investor Deep Dive</h3>
+          <p>
+            Sesiones exclusivas para inversores que desean comprender los
+            fundamentos científicos y comerciales de nuestras plataformas.
+          </p>
+          <span class="tag">4 sesiones</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonios">
+      <h2>Testimonios</h2>
+      <div class="testi-wrapper">
+        <blockquote>
+          “QuantumSyn redefine los límites de la biología sintética con rigor y
+          visión futurista.”
+          <cite>— Dra. Claudia Méndez, MIT</cite>
+        </blockquote>
+        <blockquote>
+          “Su transparencia y excelencia técnica inspiran total confianza en
+          nuestra inversión.”
+          <cite>— Luis Ramírez, Venture Catalyst</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Acceso Privado -->
+    <section id="privado" class="privado">
+      <h2>Acceso Privado Seguro</h2>
+      <p>
+        Colaboradores e inversores pueden ingresar a un portal protegido con
+        autenticación de doble factor (2FA) para revisar documentación
+        confidencial y reportes de avance.
+      </p>
+      <a href="#" class="btn-primary">Iniciar Sesión 2FA</a>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+      <h2>Contacto</h2>
+      <form class="contact-form">
+        <label>
+          Nombre
+          <input type="text" required />
+        </label>
+        <label>
+          Email
+          <input type="email" required />
+        </label>
+        <label>
+          Mensaje
+          <textarea rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn-secondary">Enviar Consulta</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="qs-footer">
+      <p>&copy; <span id="year"></span> QuantumSyn Therapeutics. Todos los derechos reservados.</p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

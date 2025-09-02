@@ -1,0 +1,257 @@
+/* QuantumSyn Therapeutics – Global Styles */
+:root {
+  --clr-bg: #f5f7fa;
+  --clr-primary: #0070f3;
+  --clr-secondary: #00c9a7;
+  --clr-text: #1a1a1a;
+  --clr-muted: #6c757d;
+  --font-base: "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-base);
+  color: var(--clr-text);
+  background: var(--clr-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: min(90%, 1200px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+a {
+  color: var(--clr-primary);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+section {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--clr-primary);
+  color: #fff;
+}
+
+.btn-secondary {
+  background: var(--clr-secondary);
+  color: #fff;
+}
+
+.qs-header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid #e6e9ec;
+}
+
+.qs-header .logo {
+  font-size: 1.5rem;
+  color: var(--clr-text);
+}
+
+.qs-header .logo span {
+  color: var(--clr-primary);
+}
+
+.qs-header nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.hero {
+  position: relative;
+  height: 70vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero-img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  text-align: center;
+  max-width: 640px;
+  padding: 1rem;
+}
+
+.viz,
+.pipeline {
+  background: #fff;
+}
+
+.viz-canvas,
+.pipeline-chart {
+  width: 100%;
+  height: 400px;
+  margin-top: 1rem;
+}
+
+.section-intro {
+  max-width: 600px;
+  margin: 0.5rem auto 1.5rem;
+  color: var(--clr-muted);
+}
+
+.text-section {
+  background: var(--clr-bg);
+}
+
+.checklist {
+  list-style: none;
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.checklist li::before {
+  content: "✔";
+  margin-right: 0.5rem;
+  color: var(--clr-secondary);
+}
+
+.programas .cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 2rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.card .tag {
+  display: inline-block;
+  margin-top: 1rem;
+  background: var(--clr-primary);
+  color: #fff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+}
+
+.testimonios {
+  background: #fff;
+}
+
+.testi-wrapper {
+  display: grid;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 2rem auto 0;
+}
+
+blockquote {
+  background: var(--clr-bg);
+  padding: 1.5rem;
+  border-left: 4px solid var(--clr-secondary);
+  font-style: italic;
+}
+
+cite {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: var(--clr-primary);
+}
+
+.privado {
+  background: var(--clr-bg);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 1.5rem auto 0;
+  text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cbd3da;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.qs-footer {
+  background: #fff;
+  padding: 1.5rem 1rem;
+  border-top: 1px solid #e6e9ec;
+  text-align: center;
+}
+
+.qs-footer .social {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .qs-header nav ul {
+    display: none;
+  }
+  .hero {
+    height: 60vh;
+  }
+}
